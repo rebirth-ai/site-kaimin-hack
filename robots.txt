@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kaimin-hack.com/sitemap.xml
